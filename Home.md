@@ -1,6 +1,17 @@
 # Q & A
 
 
+### How to use uvloop in an asyncio application?
+
+Just install the uvloop event policy:
+
+```python
+import asyncio
+import uvloop
+asyncio.set_event_loop_policy(uvloop.EventLoopPolicy())
+```
+
+
 ### How to use uvloop with aiohttp+gunicorn?
 
 You have to use a special gunicorn worker class that aiohttp bundles since 0.22.0:
